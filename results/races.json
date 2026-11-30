@@ -35,6 +35,7 @@
   "aracaju-sergipe": {
     "name": "Aracaju Sergipe",
     "years": [
+      "2026",
       "2025",
       "2024"
     ]
@@ -218,6 +219,7 @@
   "cartagena": {
     "name": "Cartagena",
     "years": [
+      "2026",
       "2025",
       "2024",
       "2023",
@@ -718,6 +720,7 @@
   "langkawi": {
     "name": "Langkawi",
     "years": [
+      "2026",
       "2025",
       "2024",
       "2023",
@@ -884,6 +887,7 @@
   "mossel-bay": {
     "name": "Mossel Bay",
     "years": [
+      "2026",
       "2025",
       "2024",
       "2023",
@@ -1379,6 +1383,7 @@
   "valdivia": {
     "name": "Valdivia",
     "years": [
+      "2026",
       "2025",
       "2024"
     ]
